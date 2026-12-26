@@ -1,10 +1,16 @@
-# Telegram 双向机器人 · 操作指南
+# Telegram 双向机器人 · 多人客服如何回复同一个私聊入口
 
 **简体中文** · [English](languages/en.md) · [العربية](languages/ar.md) · [Español](languages/es.md) · [Français](languages/fr.md) · [हिन्दी](languages/hi.md) · [Bahasa Indonesia](languages/id.md) · [日本語](languages/ja.md) · [한국어](languages/ko.md) · [Português](languages/pt.md) · [Русский](languages/ru.md) · [ไทย](languages/th.md) · [Türkçe](languages/tr.md) · [Tiếng Việt](languages/vi.md) · [繁體中文（香港）](languages/zh-HK.md) · [繁體中文（台灣）](languages/zh-TW.md)
 
 通过私聊、客服群和网页工作台接待客户，集中管理双向消息、团队权限、欢迎消息与自定义键盘。每台机器人独立管理客户和业务数据。
 
 [产品官网](https://krgbot.com/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_zh-CN) · [@KRGBOT](https://t.me/KRGBOT) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
+
+## 客户发了消息，客服群却没收到
+
+1. 让测试账号发完 `/start` 后，再单独发一句「订单什么时候发货？」。只看到欢迎语，说明启动消息能送达，还需要验证私聊转接。
+2. 所有者私聊机器人发送 `/admin`，进入「客服群设置」。没有绑定客服群时，在所有者私聊中找客户通知。
+3. 普通群里引用客户通知回复。启用话题后，在对应客户的话题中回复。用测试账号检查是否只收到一条答复。
 
 ## 两位客户同时咨询，怎样避免串单？
 
