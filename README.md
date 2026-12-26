@@ -26,6 +26,8 @@
 
 [客服群绑定与分工](https://krgbot.com/bots/twoway/guide#team-support) · [客户收不到回复的检查顺序](https://krgbot.com/bots/twoway/guide#reply-diagnosis)
 
+[复制双向机器人客服转接测试单](checklist.md)
+
 ## 功能介绍
 
 - 客户消息与回复：未绑定客服群时，所有者可在私聊中引用对应客户通知回复。绑定后可在普通群引用回复，或在对应客户话题回复；网页收件箱也可处理咨询。
