@@ -20,6 +20,12 @@
 
 [查看首次配置和排查步骤](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/guides/telegram-customer-service-bot.md)
 
+## 怎么判断双向机器人在哪一步丢了回复？
+
+先让测试账号发一条带时间的消息。客服群里完全没有通知，就核对绑定和接待权限。如果通知到了但测试账号没收到答复，记录客服是在普通群引用回复，还是在客户话题内回复。
+
+[客服群绑定与分工](https://krgbot.com/bots/twoway/guide#team-support) · [客户收不到回复的检查顺序](https://krgbot.com/bots/twoway/guide#reply-diagnosis)
+
 ## 功能介绍
 
 - 客户消息与回复：未绑定客服群时，所有者可在私聊中引用对应客户通知回复。绑定后可在普通群引用回复，或在对应客户话题回复；网页收件箱也可处理咨询。
