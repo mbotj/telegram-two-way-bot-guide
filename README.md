@@ -6,6 +6,8 @@
 
 [产品官网](https://krgbot.com/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_zh-CN) · [@KRGBOT](https://t.me/KRGBOT) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
 
+**客服回复发给了谁？** [在线查看客户收不到回复的排查步骤](https://krgbot.com/bots/twoway/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_field_guide&utm_content=two-way#reply-diagnosis) · [下载速查手册，见第 5 页](https://github.com/mbotj/krgbot-telegram-bot-guides/releases/download/quickstart-zh-v1.0/KRG-BOT-Telegram-Quickstart-ZH.pdf)
+
 ## 客户发了消息，客服群却没收到
 
 1. 让测试账号发完 `/start` 后，再单独发一句「订单什么时候发货？」。只看到欢迎语，说明启动消息能送达，还需要验证私聊转接。
