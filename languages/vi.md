@@ -4,7 +4,7 @@
 
 Xử lý các cuộc trò chuyện của khách hàng trong các cuộc trò chuyện riêng tư, nhóm hỗ trợ hoặc bảng điều khiển web. Quản lý trả lời, quyền của nhóm, thông điệp chào mừng và bàn phím tùy chỉnh. Mỗi bot giữ dữ liệu khách hàng và doanh nghiệp tách biệt.
 
-[Trang sản phẩm](https://krgbot.com/intl/vi/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_vi) · [@KRGBOT](https://t.me/KRGBOT) · [Tất cả bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/vi.md)
+[Trang sản phẩm](https://krgbot.com/intl/vi/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_vi) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Tất cả bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/vi.md)
 
 ## Tính năng
 

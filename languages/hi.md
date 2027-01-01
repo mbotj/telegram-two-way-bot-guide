@@ -4,7 +4,7 @@
 
 निजी चैट, समर्थन समूहों या वेब डैशबोर्ड में ग्राहक बातचीत का प्रबंधन करें। जवाबों, टीम अनुमतियों, स्वागत संदेशों और मनपसंद कुंजीपटल का प्रबंधन करें. प्रत्येक बॉट ग्राहक और व्यवसाय डेटा को अलग रखता है।
 
-[उत्पाद पृष्ठ](https://krgbot.com/intl/hi/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_hi) · [@KRGBOT](https://t.me/KRGBOT) · [सभी बॉट](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/hi.md)
+[उत्पाद पृष्ठ](https://krgbot.com/intl/hi/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_hi) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [सभी बॉट](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/hi.md)
 
 ## सुविधाएँ
 

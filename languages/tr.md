@@ -4,7 +4,7 @@
 
 Özel sohbetler, destek grupları veya web dashboard'da müşteri konuşmalarını yönetin. Cevapları, takım izinlerini, hoş geldin mesajlarını ve özel klavyeleri yönetin. Her bot müşteri ve iş verilerini ayrı tutar.
 
-[Ürün sayfası](https://krgbot.com/intl/tr/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_tr) · [@KRGBOT](https://t.me/KRGBOT) · [Tüm botlar](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/tr.md)
+[Ürün sayfası](https://krgbot.com/intl/tr/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_tr) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Tüm botlar](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/tr.md)
 
 ## Özellikler
 

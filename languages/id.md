@@ -4,7 +4,7 @@
 
 Mengatur percakapan pelanggan dalam obrolan pribadi, kelompok dukungan atau dashboard web. Urus jawaban, izin tim, pesan selamat datang dan papan ketik tersuai. Setiap bot menyimpan data pelanggan dan bisnis terpisah.
 
-[Halaman produk](https://krgbot.com/intl/id/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_id) · [@KRGBOT](https://t.me/KRGBOT) · [Semua bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/id.md)
+[Halaman produk](https://krgbot.com/intl/id/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_id) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Semua bot](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/id.md)
 
 ## Fitur
 

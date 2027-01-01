@@ -4,7 +4,7 @@
 
 透過私聊、客服群和網頁工作臺接待客戶，集中管理雙向訊息、團隊權限、歡迎訊息與自定義鍵盤。每臺機器人獨立管理客戶和業務資料。
 
-[產品網頁](https://krgbot.com/intl/zh-TW/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_zh-TW) · [@KRGBOT](https://t.me/KRGBOT) · [機器人總覽](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/zh-TW.md)
+[產品網頁](https://krgbot.com/intl/zh-TW/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_zh-TW) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [機器人總覽](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/zh-TW.md)
 
 ## 功能介紹
 

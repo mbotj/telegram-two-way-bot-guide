@@ -4,7 +4,7 @@
 
 معالجة محادثات العملاء في المحادثات الخاصة، أو مجموعات الدعم أو لوحة التحكم على شبكة الإنترنت. إدارة الردود، وتصاريح الفريق، ورسائل الترحيب، ولوحات مفاتيح مخصصة. كل بوت يحافظ على بيانات العملاء وبيانات الأعمال التجارية منفصلة.
 
-[صفحة المنتج](https://krgbot.com/intl/ar/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_ar) · [@KRGBOT](https://t.me/KRGBOT) · [جميع البوتات](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ar.md)
+[صفحة المنتج](https://krgbot.com/intl/ar/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_ar) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [جميع البوتات](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ar.md)
 
 ## الميزات
 

@@ -4,7 +4,7 @@
 
 プライベートチャット、サポートグループ、ウェブダッシュボードで顧客の会話を扱う。返信、チームの権限、歓迎メッセージ、カスタムキーボードを管理します。各ボットは顧客とビジネスデータを分離して保持する。
 
-[製品ページ](https://krgbot.com/intl/ja/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_ja) · [@KRGBOT](https://t.me/KRGBOT) · [ボット一覧](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ja.md)
+[製品ページ](https://krgbot.com/intl/ja/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_ja) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [ボット一覧](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ja.md)
 
 ## 主な機能
 

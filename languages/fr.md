@@ -4,7 +4,7 @@
 
 Gérez les conversations clients dans des chats privés, des groupes de support ou le tableau de bord Web. Gérez les réponses, les autorisations d'équipe, les messages de bienvenue et les claviers personnalisés. Chaque bot sépare les données client et les données d’entreprise.
 
-[Page du produit](https://krgbot.com/intl/fr/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_fr) · [@KRGBOT](https://t.me/KRGBOT) · [Tous les bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/fr.md)
+[Page du produit](https://krgbot.com/intl/fr/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_fr) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [Tous les bots](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/fr.md)
 
 ## Fonctionnalités
 

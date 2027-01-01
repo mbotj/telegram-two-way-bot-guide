@@ -4,7 +4,7 @@
 
 จัดการการสนทนาของลูกค้าในช็อตส่วนตัว, กลุ่มสนับสนุนหรือหน้าจอควบคุมทางเว็บ จัดการการตอบกลับ สิทธิ์ของทีม ข้อความต้อนรับ และแป้นพิมพ์ที่กำหนดเอง บอตแต่ละตัว เก็บข้อมูลลูกค้าและข้อมูลธุรกิจแยกกัน
 
-[หน้าผลิตภัณฑ์](https://krgbot.com/intl/th/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_th) · [@KRGBOT](https://t.me/KRGBOT) · [บอตทั้งหมด](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/th.md)
+[หน้าผลิตภัณฑ์](https://krgbot.com/intl/th/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_th) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [บอตทั้งหมด](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/th.md)
 
 ## ฟีเจอร์
 

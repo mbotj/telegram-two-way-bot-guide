@@ -4,7 +4,7 @@
 
 비공개 채팅, 지원 그룹 또는 웹 대시보드에서 고객 대화를 처리합니다. 답변, 팀 권한, 환영 메시지 및 사용자 지정 키보드를 관리합니다. 각 봇은 고객 데이터와 비즈니스 데이터를 분리합니다.
 
-[제품 페이지](https://krgbot.com/intl/ko/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_ko) · [@KRGBOT](https://t.me/KRGBOT) · [전체 봇](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ko.md)
+[제품 페이지](https://krgbot.com/intl/ko/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_ko) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [전체 봇](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/languages/ko.md)
 
 ## 주요 기능
 

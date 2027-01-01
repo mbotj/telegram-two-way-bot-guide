@@ -4,7 +4,7 @@
 
 通过私聊、客服群和网页工作台接待客户，集中管理双向消息、团队权限、欢迎消息与自定义键盘。每台机器人独立管理客户和业务数据。
 
-[产品官网](https://krgbot.com/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_zh-CN) · [@KRGBOT](https://t.me/KRGBOT) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
+[产品官网](https://krgbot.com/bots/twoway?utm_source=github&utm_medium=referral&utm_campaign=krg_handbooks&utm_content=twoway_zh-CN) · [@KRGBOT](https://t.me/KRGBOT?start=ref_github) · [机器人总目录](https://github.com/mbotj/krgbot-telegram-bot-guides/blob/main/README.md)
 
 **客服回复发给了谁？** [在线查看客户收不到回复的排查步骤](https://krgbot.com/bots/twoway/guide?utm_source=github&utm_medium=referral&utm_campaign=krg_field_guide&utm_content=two-way#reply-diagnosis) · [下载速查手册，见第 5 页](https://github.com/mbotj/krgbot-telegram-bot-guides/releases/download/quickstart-zh-v1.0/KRG-BOT-Telegram-Quickstart-ZH.pdf)
 
